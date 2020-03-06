@@ -55,3 +55,17 @@ Each plant card has an associated info button, which displays more information a
   <h4 class="ai_plantInfoExplanation_header">Propagation</h4>
   <p class="ai_plantInfoExplanation_text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam cursus molestie placerat. Nulla gravida sagittis mauris sit amet pellentesque. Ut turpis velit, ultrices ut dolor sit amet, suscipit tincidunt enim. Phasellus ut neque tempor, interdum massa vitae, egestas odio. Proin at nisl semper, porta lacus vel, imperdiet tellus. Duis condimentum est a dignissim volutpat.</p>
 </div>```
+
+Each plant has additional descriptions of the required light, watering, soil + instructions on how to propagate it to acquire more plants.
+
+# Aloe Vera
+### Light
+Indirect sunlight, plant tissue starts to become yellow if exposed to direct sunlight. 
+
+### Watering
+Let the soil dry between waterings, water once every 3 weeks
+
+### Soil
+Prone to rotting with too much water so need a good drainage agent. Perlite, pumice, etc.
+
+### Propagation
