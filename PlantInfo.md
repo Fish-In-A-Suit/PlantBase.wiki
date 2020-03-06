@@ -1,6 +1,6 @@
 Each plant card has an associated info button, which displays more information about that plant. The general form to add additional plant info is as follows:
 
-```
+```html
 !-- Responsible for displaying additional info about a product-->
 <div class="row no-gutters ai_secondaryNavbar">
   <div class="col text-left">
